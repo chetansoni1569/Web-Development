@@ -1,0 +1,25 @@
+body{
+    background: url(WhatsApp\ Image\ 2025-09-17\ at\ 09.13.09.jpeg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 100vh;
+
+}
+h1{
+    text-align: center;
+    color: red;
+    font-size: 100px;
+    margin-top: 40vh;
+}
+h2{
+    text-align: center;
+    color: white;
+    letter-spacing: 10px;
+}
+nav{
+    text-align: right;
+}
+button{
+    color: white;
+    background-color: red;
+}
